@@ -1,0 +1,1 @@
+var e=null;function t(t){e?.(),e=null;let n=document.documentElement;if(t!==`system`){n.dataset.theme=t;return}let r=window.matchMedia(`(prefers-color-scheme: dark)`);n.dataset.theme=r.matches?`dark`:`light`;let i=e=>{n.dataset.theme=e.matches?`dark`:`light`};r.addEventListener(`change`,i),e=()=>{r.removeEventListener(`change`,i)}}export{t};

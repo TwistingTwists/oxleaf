@@ -1,0 +1,1 @@
+import{n as e}from"./clsx-D39NVRZU.js";var t=e(),n={position:`absolute`,width:`1px`,height:`1px`,padding:0,margin:`-1px`,overflow:`hidden`,clipPath:`inset(50%)`,whiteSpace:`nowrap`,borderWidth:0};function r({children:e,id:r}){return(0,t.jsx)(`span`,{id:r,className:`sr-only`,style:n,children:e})}export{r as t};

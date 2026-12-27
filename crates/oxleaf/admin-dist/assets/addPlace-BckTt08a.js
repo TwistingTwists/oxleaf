@@ -1,0 +1,1 @@
+function e(e){if(typeof e!=`object`||!e)return null;let t=e.leaf;return typeof t==`string`?{leaf:t}:e.root===`data`?{root:`data`}:null}function t(e,t,n){let r=`/admin/sites/${e}/leaves/new?type=${t}`;return`leaf`in n?`${r}&parent=${n.leaf}`:r}export{t as n,e as t};

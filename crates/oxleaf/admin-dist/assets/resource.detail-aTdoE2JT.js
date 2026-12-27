@@ -1,0 +1,1 @@
+import{t as e}from"./views-C4xg4QVa.js";import{n as t}from"./clsx-D39NVRZU.js";var n=t();function r({props:t}){return(0,n.jsx)(e,{props:t})}export{r as default};

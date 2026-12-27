@@ -1,0 +1,1 @@
+function e(e){for(let t=0;t<e.length;t+=1){let n=e.charCodeAt(t);if(n<32||n===127)return!0}return!1}function t(t){if(t==null)return`/admin`;let n=t===`/admin`||t.startsWith(`/admin/`),r=t.startsWith(`//`)||t.includes(`\\`)||e(t);return n&&!r?t:`/admin`}export{t};

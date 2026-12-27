@@ -1,0 +1,1 @@
+var e=`oxleaf.flash`;function t(t,n=window.sessionStorage){try{n.setItem(e,t)}catch{}}var n;function r(t=window.sessionStorage){if(n!==void 0)return n;try{let r=t.getItem(e);t.removeItem(e),n=r===`signedOut`||r===`passwordChanged`?r:null}catch{n=null}return n}function i(){n=null}export{t as n,r,i as t};

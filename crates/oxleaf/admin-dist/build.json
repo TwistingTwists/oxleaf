@@ -1,0 +1,13 @@
+{
+  "outcome": "spa",
+  "locales": [
+    "en",
+    "nl"
+  ],
+  "built_at": "2026-12-23T14:03:56.734Z",
+  "icons": {
+    "svg": "assets/favicon-DY0F2bs3.svg",
+    "png32": "assets/favicon-32-BB8Jrim7.png",
+    "png16": "assets/favicon-16-CjcVY9qO.png"
+  }
+}

@@ -1,0 +1,1 @@
+var e=15e3;function t(t){Number.isFinite(t)&&t>0&&(e=t)}function n(){return e}export{t as n,n as t};

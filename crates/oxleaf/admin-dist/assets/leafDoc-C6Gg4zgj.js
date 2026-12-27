@@ -1,0 +1,1 @@
+function e(e){let t=e.access;return typeof t==`object`&&t?t:{}}function t(e,t,n){return e[t]?.includes(n)??!1}var n=`leaf-publish-more`;export{e as n,t as r,n as t};
